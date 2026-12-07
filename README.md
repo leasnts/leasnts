@@ -1,21 +1,15 @@
-### Hi, I'm Léa 👋
+### Léa Santos — product designer who ships
 
-Product designer who ships. I design apps and build them, from the first sketch to the App Store.
+I design apps, then I build them. One person from the first sketch to the App Store review.
 Design partner for founders at [leasantos.me](https://leasantos.me).
 
 ---
 
-### chapi — read the same book, together
+#### chapi · my own app
 
 <a href="https://apps.apple.com/fr/app/chapi/id6758789521"><img src="chapi.png" alt="chapi, App Store screenshots" /></a>
 
-A cosy iOS app to read a book with your friends: see where everyone is, leave notes that only open when you reach that page, keep your streak alive.
-Designed and coded solo. Live on the [App Store](https://apps.apple.com/fr/app/chapi/id6758789521) · [chapi.leasantos.me](https://chapi.leasantos.me)
+Read the same book as your friends: everyone's page on one thread, notes that stay sealed until you reach them, a streak to keep warm.
+Designed, coded and shipped solo. [App Store](https://apps.apple.com/fr/app/chapi/id6758789521) · [chapi.leasantos.me](https://chapi.leasantos.me)
 
-`Expo` · `React Native` · `TypeScript` · `Supabase` · `iOS 26` · `Remotion`
-
----
-
-### Also
-
-- [studiosantos](https://github.com/leasnts/studiosantos) — Claude skills for designers
+`Expo` · `React Native` · `TypeScript` · `Supabase` · `iOS 26`
