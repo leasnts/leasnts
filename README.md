@@ -5,7 +5,7 @@ Design partner for founders at [leasantos.me](https://leasantos.me).
 
 ---
 
-#### chapi · my own app
+#### chapi : my own app
 
 <a href="https://apps.apple.com/fr/app/chapi/id6758789521"><img src="chapi.png" alt="chapi, App Store screenshots" /></a>
 
